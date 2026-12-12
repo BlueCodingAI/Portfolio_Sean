@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sean Dinwiddie · Résumé</title>
+  <meta name="description" content="Résumé of Sean Dinwiddie, Full Stack Architect / Engineer and Technical Consultant (Sean Tech Solutions).">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <style>
+    @font-face { font-family: "Bricolage Grotesque"; src: url("assets/fonts/bricolage-grotesque.woff2") format("woff2"); font-weight: 400 800; }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/inter.woff2") format("woff2"); font-weight: 400 700; }
+    @font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/jetbrains-mono.woff2") format("woff2"); font-weight: 400 600; }
+
+    :root {
+      --ink: #0d1a16;
+      --text: #2b3b35;
+      --muted: #627570;
+      --line: #dde6e2;
+      --accent: #08875f;
+      --accent-soft: #e3f3ec;
+      --amber: #c05c12;
+      --dark: #0a1814;
+      --side: #f3f7f5;
+      --grad: linear-gradient(100deg, #5ef0c3 0%, #b9f09a 50%, #ffb169 100%);
+      --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+      --body: "Inter", "Segoe UI", system-ui, sans-serif;
+      --mono: "JetBrains Mono", Consolas, monospace;
+    }
+    * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    html, body { margin: 0; }
+    body {
+      font-family: var(--body); color: var(--text); font-size: 12.2px; line-height: 1.5;
+      background: #dfe6e2; -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3, p, ul { margin: 0; }
+    ul { padding: 0; list-style: none; }
+
+    /* ---------- Screen toolbar ---------- */
+    .toolbar {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+      padding: 14px clamp(16px, 4vw, 40px);
+      background: rgba(10, 24, 20, 0.92); color: #fff;
+      -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+      font-size: 14px;
+    }
+    .toolbar__title { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 700; font-size: 16px; }
+    .toolbar__mark { width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; background: var(--grad); color: #04140f; font-size: 12px; font-weight: 800; }
+    .toolbar__actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tbtn {
+      display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px;
+      font: 600 13.5px var(--body); cursor: pointer; border: 1px solid rgba(255, 255, 255, 0.25); color: #fff; background: rgba(255, 255, 255, 0.06);
+      transition: border-color .2s, transform .2s;
+    }
+    .tbtn:hover { border-color: #5ef0c3; transform: translateY(-1px); }
+    .tbtn--primary { background: #5ef0c3; color: #03241a; border-color: #5ef0c3; }
+    .tbtn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    .sheets { display: grid; justify-content: center; gap: 28px; padding: 32px 16px 64px; }
+
+    /* ---------- Page ---------- */
+    .page {
+      position: relative; width: 8.5in; height: 11in; overflow: hidden;
+      background: #fff; box-shadow: 0 24px 60px -24px rgba(10, 30, 22, 0.35);
+      display: flex; flex-direction: column;
+    }
+    .r-head {
+      position: relative; display: grid; grid-template-columns: auto 1fr auto; gap: 22px; align-items: center;
+      padding: 20px 38px 18px; color: #fff;
+      background:
+        radial-gradient(420px 220px at 0% 0%, rgba(94, 240, 195, 0.22), transparent 70%),
+        radial-gradient(380px 220px at 100% 100%, rgba(255, 177, 105, 0.16), transparent 70%),
+        var(--dark);
+    }
+    .r-head::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--grad); }
+    .r-photo { width: 104px; height: 104px; border-radius: 50%; padding: 3px; background: var(--grad); }
+    .r-photo img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; border: 3px solid var(--dark); }
+    .r-kicker { font-family: var(--mono); font-size: 9.5px; letter-spacing: .18em; text-transform: uppercase; color: #5ef0c3; }
+    .r-head h1 { font-family: var(--display); font-weight: 700; font-size: 38px; line-height: 1.02; letter-spacing: -0.03em; margin: 4px 0 6px; }
+    .r-title { font-size: 13.5px; font-weight: 600; color: #fff; }
+    .r-headline { font-size: 11.5px; color: rgba(255, 255, 255, 0.68); margin-top: 3px; }
+    .r-contact { display: grid; gap: 3px; font-size: 11px; line-height: 1.3; color: rgba(255, 255, 255, 0.86); padding-left: 22px; border-left: 1px solid rgba(255, 255, 255, 0.16); }
+    .r-contact li { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+    .r-contact svg { width: 13px; height: 13px; flex: none; fill: none; stroke: #5ef0c3; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .r-contact a:hover, .r-contact a:focus-visible { text-decoration: underline; }
+
+    .r-head--slim { grid-template-columns: 1fr auto; padding: 18px 38px 18px; }
+    .r-head--slim h1 { font-size: 22px; margin: 0; }
+    .r-head--slim .r-title { font-size: 11.5px; color: rgba(255, 255, 255, 0.72); font-weight: 500; text-align: right; }
+
+    .r-body { flex: 1; display: grid; grid-template-columns: 1fr 236px; min-height: 0; }
+    .r-main { padding: 26px 30px 20px 38px; display: flex; flex-direction: column; gap: 19px; }
+    .r-side { background: var(--side); padding: 26px 26px 20px; display: flex; flex-direction: column; gap: 19px; border-left: 1px solid var(--line); }
+
+    .r-h {
+      display: flex; align-items: center; gap: 10px; margin-bottom: 9px;
+      font-family: var(--display); font-weight: 700; font-size: 12.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink);
+    }
+    .r-h::before { content: ""; width: 7px; height: 7px; border-radius: 2px; background: var(--accent); transform: rotate(45deg); flex: none; }
+    .r-h::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+    .r-profile { font-size: 12.4px; color: var(--text); }
+    .r-profile strong { color: var(--ink); }
+
+    .r-expertise { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 16px; }
+    .r-expertise li { display: flex; gap: 7px; align-items: flex-start; font-size: 11.6px; line-height: 1.4; }
+    .r-expertise li::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); margin-top: 6px; flex: none; }
+
+    .r-role__top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+    .r-role h3 { font-family: var(--display); font-size: 14.5px; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); line-height: 1.25; }
+    .r-date { font-family: var(--mono); font-size: 10px; color: var(--accent); font-weight: 600; white-space: nowrap; }
+    .r-org { font-size: 11.4px; color: var(--muted); margin: 2px 0 7px; }
+    .r-bullets { display: grid; gap: 5px; }
+    .r-bullets li { position: relative; padding-left: 14px; font-size: 11.7px; line-height: 1.48; }
+    .r-bullets li::before { content: ""; position: absolute; left: 2px; top: 7px; width: 6px; height: 1.5px; background: var(--accent); }
+    .r-bullets strong { color: var(--ink); font-weight: 600; }
+
+    .r-projects { display: grid; gap: 11px; }
+    .r-proj { padding: 10px 12px 10px 13px; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; }
+    .r-proj__top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+    .r-proj h3 { font-family: var(--display); font-size: 13px; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+    .r-proj p { font-size: 11.3px; line-height: 1.45; margin-top: 2px; }
+    .r-proj__metrics { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 6px; }
+    .r-proj__metrics span { font-size: 10px; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 2px 7px; border-radius: 999px; }
+    .r-proj__metrics span.tech { color: var(--muted); background: #eef1f0; font-family: var(--mono); font-weight: 500; font-size: 9.5px; }
+
+    .r-quotes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .r-quote { padding: 11px 13px; background: var(--side); border-radius: 8px; border: 1px solid var(--line); }
+    .r-quote p { font-size: 11.5px; font-style: italic; color: var(--ink); line-height: 1.5; }
+    .r-quote span { display: block; margin-top: 5px; font-size: 10px; color: var(--muted); }
+    .r-quote .stars { color: var(--amber); letter-spacing: 1px; font-style: normal; margin-right: 4px; }
+
+    /* Sidebar blocks */
+    .r-score { display: flex; align-items: flex-end; gap: 10px; margin-bottom: 10px; }
+    .r-score b { font-family: var(--display); font-size: 40px; line-height: .85; letter-spacing: -0.04em; color: var(--ink); }
+    .r-score .stars { color: var(--amber); font-size: 13px; letter-spacing: 1px; display: block; }
+    .r-score small { font-size: 10.5px; color: var(--muted); }
+    .r-bars { display: grid; gap: 8px; }
+    .r-bar__label { display: flex; justify-content: space-between; font-size: 10.8px; color: var(--text); margin-bottom: 3px; }
+    .r-bar__label b { color: var(--ink); }
+    .r-bar__track { height: 5px; border-radius: 999px; background: #dbe5e0; overflow: hidden; }
+    .r-bar__fill { height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--accent), #4f8f22 70%, var(--amber)); }
+
+    .r-list { display: grid; gap: 6px; }
+    .r-list li { display: flex; gap: 8px; align-items: flex-start; font-size: 11.2px; line-height: 1.4; }
+    .r-list svg { width: 13px; height: 13px; margin-top: 1px; flex: none; fill: none; stroke: var(--accent); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .r-list small { display: block; color: var(--muted); font-size: 10px; }
+
+    .r-skill { margin-bottom: 10px; }
+    .r-skill:last-child { margin-bottom: 0; }
+    .r-skill h4 { margin: 0 0 5px; font-size: 10px; font-family: var(--mono); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+    .r-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+    .r-chips span { font-size: 10.3px; line-height: 1.2; padding: 3px 7px; border-radius: 999px; background: #fff; border: 1px solid var(--line); color: var(--ink); }
+
+    .r-recent { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; }
+    .r-recent li { position: relative; padding-left: 12px; font-size: 11.2px; line-height: 1.4; }
+    .r-recent li::before { content: ""; position: absolute; left: 0; top: 6px; width: 5px; height: 5px; border-radius: 50%; background: var(--amber); }
+
+    .r-cta { margin-top: auto; padding: 14px; border-radius: 10px; background: var(--dark); color: #fff; }
+    .r-cta strong { display: block; font-family: var(--display); font-size: 14px; letter-spacing: -0.01em; }
+    .r-cta p { font-size: 10.5px; color: rgba(255, 255, 255, 0.72); margin-top: 3px; }
+    .r-cta a { display: inline-block; margin-top: 8px; font-size: 10.5px; font-weight: 600; color: #5ef0c3; }
+
+    .r-foot {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 9px 38px; border-top: 1px solid var(--line);
+      font-family: var(--mono); font-size: 9px; letter-spacing: .06em; color: var(--muted); text-transform: uppercase;
+    }
+
+    @page { size: letter; margin: 0; }
+    @media print {
+      body { background: #fff; }
+      .toolbar { display: none !important; }
+      .sheets { display: block; padding: 0; }
+      .page { box-shadow: none; margin: 0; break-after: page; page-break-after: always; }
+      .page:last-child { break-after: auto; page-break-after: auto; }
+    }
+    @media screen and (max-width: 860px) {
+      .sheets { justify-content: start; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div class="toolbar__title"><span class="toolbar__mark">SD</span>Sean Dinwiddie · Résumé</div>
+    <div class="toolbar__actions">
+      <a class="tbtn" href="index.html"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Portfolio</a>
+      <button class="tbtn" type="button" onclick="window.print()"><svg viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>Print</button>
+      <a class="tbtn tbtn--primary" href="assets/Sean-Dinwiddie-Resume.pdf" download="Sean-Dinwiddie-Resume.pdf"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Download PDF</a>
+    </div>
+  </div>
+
+  <div class="sheets">
+    <!-- =================== PAGE 1 =================== -->
+    <section class="page" aria-label="Résumé page 1">
+      <header class="r-head">
+        <div class="r-photo"><img src="assets/img/avatar.png" alt="Sean Dinwiddie"></div>
+        <div>
+          <div class="r-kicker">Sean Tech Solutions</div>
+          <h1>Sean Dinwiddie</h1>
+          <p class="r-title">Full Stack Architect / Engineer &amp; Technical Consultant</p>
+          <p class="r-headline">AI Full-Stack Dev · Web, Mobile, SaaS, APIs, Cloud</p>
+        </div>
+        <ul class="r-contact">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m3 6 9 7 9-7"/></svg><a href="mailto:bluewonder0929@gmail.com">bluewonder0929@gmail.com</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2.5"/><path d="M12 18h.01"/></svg><a href="tel:+13527495509">+1 (352) 749-5509</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><a href="https://wa.me/15404436640">WhatsApp +15404436640</a></li>
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><a href="https://www.freelancer.com/u/seandinwiddie">freelancer.com/u/seandinwiddie</a></li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 10c0 5-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>United States · Remote</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>Verified · Preferred Freelancer</li>
+          <li><svg viewBox="0 0 24 24"><path d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95L12 2.5z"/></svg>5.0 rating · 60 reviews</li>
+        </ul>
+      </header>
+
+      <div class="r-body">
+        <main class="r-main">
+          <section>
+            <h2 class="r-h">Profile</h2>
+            <p class="r-profile">
+              Full-stack engineer and technical consultant with <strong>more than 20 years of experience</strong> architecting scalable, high-performance systems that deliver real business value.
+              Builds across web, mobile, SaaS, APIs, cloud and AI, with an emphasis on strictly typed code, modern frameworks and user-centric interfaces.
+              Freelancer.com member since 2010, with <strong>Preferred Freelancer</strong> status and a <strong>5.0 rating across 60 client reviews</strong>.
+            </p>
+          </section>
+
+          <section>
+            <h2 class="r-h">Core expertise</h2>
+            <ul class="r-expertise">
+              <li>Web &amp; software architecture and implementation</li>
+              <li>Application development with strict typing</li>
+              <li>Full-stack development with modern frameworks</li>
+              <li>Performance optimization &amp; scalability</li>
+              <li>User-centric interface design &amp; development</li>
+              <li>Technical consulting &amp; business value</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="r-h">Experience</h2>
+            <div class="r-role">
+              <div class="r-role__top">
+                <h3>Full Stack Architect / Engineer &amp; Technical Consultant</h3>
+                <span class="r-date">Apr 2010 – Present</span>
+              </div>
+              <div class="r-org">Sean Tech Solutions · Independent, via Freelancer.com</div>
+              <ul class="r-bullets">
+                <li>Designs and delivers end-to-end software for clients across <strong>web, mobile, SaaS, APIs, cloud and AI</strong>, from quick fixes on live sites to complete platforms.</li>
+                <li>Holds a <strong>5.0 average rating</strong> across 60 reviews, with <strong>94%</strong> of jobs completed, <strong>99%</strong> on budget and <strong>98%</strong> on time.</li>
+                <li>Recent work (Oct–Dec 2026): moved a legacy ASP.NET database from an online server to a client’s desktop, redesigned React UI/UX pages and a client dashboard, automated a Victron PV system with Node-RED, fixed sub-domain data display issues and added catering pages to a restaurant website.</li>
+                <li>Extends beyond code into 3D and design work, including realistic 3D automotive seat configurator models, a Roblox roleplay game and an animated character video.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section>
+            <h2 class="r-h">Selected projects</h2>
+            <div class="r-projects">
+              <div class="r-proj">
+                <div class="r-proj__top"><h3>Crypto Trading Bot Platform</h3><span class="r-date">Oct 2024 – Jan 2025</span></div>
+                <p>Real-time crypto trading platform with live charting, automated trading bots, analytics and multi-exchange integration.</p>
+                <div class="r-proj__metrics"><span>$5M+ daily volume</span><span>99.99% uptime</span><span>&lt;100ms execution</span><span class="tech">WebSocket</span><span class="tech">D3.js</span></div>
+              </div>
+              <div class="r-proj">
+                <div class="r-proj__top"><h3>AI Image Recognition System</h3><span class="r-date">Aug 2024 – Nov 2024</span></div>
+                <p>Computer-vision platform for classification, object detection and automated quality inspection.</p>
+                <div class="r-proj__metrics"><span>97.5% detection accuracy</span><span>80% less manual inspection</span><span>15+ manufacturing clients</span><span class="tech">YOLOv8</span><span class="tech">ResNet</span></div>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <aside class="r-side">
+          <section>
+            <h2 class="r-h">Track record</h2>
+            <div class="r-score">
+              <b>5.0</b>
+              <span><span class="stars">★★★★★</span><small>60 reviews on Freelancer</small></span>
+            </div>
+            <div class="r-bars">
+              <div><div class="r-bar__label"><span>Jobs completed</span><b>94%</b></div><div class="r-bar__track"><div class="r-bar__fill" style="width:94%"></div></div></div>
+              <div><div class="r-bar__label"><span>On budget</span><b>99%</b></div><div class="r-bar__track"><div class="r-bar__fill" style="width:99%"></div></div></div>
+              <div><div class="r-bar__label"><span>On time</span><b>98%</b></div><div class="r-bar__track"><div class="r-bar__fill" style="width:98%"></div></div></div>
+              <div><div class="r-bar__label"><span>Accept rate</span><b>90%</b></div><div class="r-bar__track"><div class="r-bar__fill" style="width:90%"></div></div></div>
+            </div>
+          </section>
+
+          <section>
+            <h2 class="r-h">Credentials</h2>
+            <ul class="r-list">
+              <li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg><span>Preferred Freelancer<small>Freelancer.com</small></span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Verified by Freelancer</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>6 client recommendations</span></li>
+              <li><svg viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span>Member since April 24, 2010</span></li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="r-h">Skills</h2>
+            <div class="r-skill"><h4>Languages</h4><div class="r-chips"><span>TypeScript</span><span>JavaScript</span><span>Python</span><span>PHP</span><span>Java</span><span>C#</span><span>C++</span><span>Rust</span><span>SQL</span></div></div>
+            <div class="r-skill"><h4>Frontend &amp; UI</h4><div class="r-chips"><span>React.js</span><span>Vue.js</span><span>AngularJS</span><span>HTML5</span><span>CSS</span><span>UI / UX</span></div></div>
+            <div class="r-skill"><h4>Backend &amp; APIs</h4><div class="r-chips"><span>Node.js</span><span>Django</span><span>Laravel</span><span>ASP.NET</span><span>RESTful API</span><span>OAuth</span></div></div>
+            <div class="r-skill"><h4>Databases</h4><div class="r-chips"><span>PostgreSQL</span><span>MySQL</span><span>MS SQL Server</span><span>SQLite</span><span>MongoDB</span></div></div>
+            <div class="r-skill"><h4>Mobile</h4><div class="r-chips"><span>Flutter</span><span>iOS</span><span>Android</span></div></div>
+          </section>
+        </aside>
+      </div>
+      <footer class="r-foot"><span>Sean Dinwiddie · Résumé</span><span>Page 1 of 2</span></footer>
+    </section>
+
+    <!-- =================== PAGE 2 =================== -->
+    <section class="page" aria-label="Résumé page 2">
+      <header class="r-head r-head--slim">
+        <h1>Sean Dinwiddie</h1>
+        <p class="r-title">Full Stack Architect / Engineer &amp; Technical Consultant<br>freelancer.com/u/seandinwiddie</p>
+      </header>
+
+      <div class="r-body">
+        <main class="r-main">
+          <section>
+            <h2 class="r-h">Selected projects, continued</h2>
+            <div class="r-projects">
+              <div class="r-proj">
+                <div class="r-proj__top"><h3>Learning Management System</h3><span class="r-date">Jun 2023 – Sep 2023</span></div>
+                <p>E-learning platform with video courses, quizzes, progress tracking, certification management and AI learning-path recommendations.</p>
+                <div class="r-proj__metrics"><span>50,000+ students</span><span>200+ courses</span><span>85% completion (industry ~15%)</span></div>
+              </div>
+              <div class="r-proj">
+                <div class="r-proj__top"><h3>Food Delivery Mobile App</h3><span class="r-date">Jun 2023 – Oct 2023</span></div>
+                <p>Flutter delivery app with real-time order tracking, a restaurant portal and an order-routing algorithm.</p>
+                <div class="r-proj__metrics"><span>25,000+ orders in Q1</span><span>28-min avg. delivery</span><span>4.8★ user rating</span><span class="tech">Flutter</span></div>
+              </div>
+              <div class="r-proj">
+                <div class="r-proj__top"><h3>AI Healthcare Diagnostics</h3><span class="r-date">Mar 2019 – Aug 2019</span></div>
+                <p>Medical diagnostics platform combining medical image analysis with clinical decision support.</p>
+                <div class="r-proj__metrics"><span>95% diagnostic accuracy</span><span>30+ clinics</span><span>60% faster turnaround</span></div>
+              </div>
+              <div class="r-proj">
+                <div class="r-proj__top"><h3>Boat Sales Website</h3></div>
+                <p>Marketplace for boats, yachts and marine products with listings, search and filtering, role-based dashboards, lead management and an admin panel.</p>
+                <div class="r-proj__metrics"><span>Role-based dashboards</span><span>Lead management</span><span>Admin panel</span></div>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <h2 class="r-h">Recent client engagements</h2>
+            <ul class="r-recent">
+              <li>Convert ASP.NET DB to Desktop</li>
+              <li>Fix Data Display Issue on Sub-Domains</li>
+              <li>Victron PV Automation with Node-RED</li>
+              <li>BizFete Wholesale Site Fixes &amp; Redesign</li>
+              <li>Dashboard Cosmetic Redesign</li>
+              <li>React UI/UX Pages Redesign</li>
+              <li>Add Catering Pages to Restaurant Site</li>
+              <li>3D Automotive Seat Configurator Models</li>
+              <li>Roblox RP Game Creation</li>
+              <li>Modern Indoor Lighting Design</li>
+              <li>Translate Austrian Prints &amp; 3D Models</li>
+              <li>Residential Subdivision Sketch Plan</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="r-h">Client feedback</h2>
+            <div class="r-quotes">
+              <div class="r-quote">
+                <p>“Sean has been fantastic to work with. He is professional, responsive, and truly cares about the quality of his work.”</p>
+                <span><span class="stars">★★★★★</span>Dashboard Cosmetic Redesign · Nov 2026</span>
+              </div>
+              <div class="r-quote">
+                <p>“He was really professional, delivered on time, was proactive. I would continue working with him in the future.”</p>
+                <span><span class="stars">★★★★★</span>React UI/UX Pages Redesign · Oct 2026</span>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <aside class="r-side">
+          <section>
+            <h2 class="r-h">More skills</h2>
+            <div class="r-skill"><h4>AI &amp; Data</h4><div class="r-chips"><span>Machine Learning</span><span>Artificial Intelligence</span><span>Data Science</span><span>Image Processing</span><span>Data Analytics</span><span>Web Scraping</span></div></div>
+            <div class="r-skill"><h4>Commerce &amp; Platforms</h4><div class="r-chips"><span>Shopify</span><span>WooCommerce</span><span>WordPress</span><span>Odoo</span><span>LMS</span><span>ERP</span><span>CRM</span></div></div>
+            <div class="r-skill"><h4>Embedded &amp; IoT</h4><div class="r-chips"><span>Embedded Systems</span><span>Firmware</span><span>IoT</span><span>Arduino</span><span>MQTT</span><span>BLE</span><span>PCB Layout</span></div></div>
+            <div class="r-skill"><h4>Blockchain &amp; Security</h4><div class="r-chips"><span>Blockchain</span><span>Ethereum</span><span>Cryptography</span><span>Web Security</span><span>Penetration Testing</span></div></div>
+            <div class="r-skill"><h4>Design &amp; 3D</h4><div class="r-chips"><span>3D Modelling</span><span>3D Rendering</span><span>Animation</span><span>Graphic Design</span><span>Illustrator</span><span>Photoshop</span></div></div>
+            <div class="r-skill"><h4>Tools &amp; Practices</h4><div class="r-chips"><span>Git</span><span>Linux</span><span>Agile</span><span>Debugging</span><span>Documentation</span></div></div>
+          </section>
+
+          <section>
+            <h2 class="r-h">Languages</h2>
+            <ul class="r-list">
+              <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span>English</span></li>
+            </ul>
+          </section>
+
+          <div class="r-cta">
+            <strong>Let’s build something that scales.</strong>
+            <p>Full portfolio, all 60 reviews and hiring on Freelancer.</p>
+            <a href="https://www.freelancer.com/u/seandinwiddie">freelancer.com/u/seandinwiddie →</a>
+          </div>
+        </aside>
+      </div>
+      <footer class="r-foot"><span>Sean Dinwiddie · Résumé</span><span>Page 2 of 2</span></footer>
+    </section>
+  </div>
+</body>
+</html>

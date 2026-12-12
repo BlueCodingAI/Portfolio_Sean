@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sean Dinwiddie · Full-Stack Architect &amp; AI Developer</title>
+  <meta name="description" content="Sean Dinwiddie (Sean Tech Solutions) is a full-stack architect, engineer and technical consultant with 20+ years of experience across web, mobile, SaaS, APIs, cloud and AI. Preferred Freelancer with a 5.0 rating.">
+  <meta name="theme-color" content="#060a09">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sean Dinwiddie · Full-Stack Architect &amp; AI Developer">
+  <meta property="og:description" content="AI full-stack developer for web, mobile, SaaS, APIs and cloud. 20+ years of experience, 5.0 rating on Freelancer.">
+  <meta property="og:image" content="assets/img/cover.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t); } catch (e) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sean Dinwiddie",
+    "jobTitle": "Full Stack Architect, Engineer & Technical Consultant",
+    "worksFor": { "@type": "Organization", "name": "Sean Tech Solutions" },
+    "sameAs": ["https://www.freelancer.com/u/seandinwiddie"]
+  }
+  </script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="blob blob--3"></div>
+    <div class="noise"></div>
+  </div>
+
+  <!-- Icon sprite -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="ring-grad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" style="stop-color: var(--accent)" />
+        <stop offset="1" style="stop-color: var(--accent-2)" />
+      </linearGradient>
+    </defs>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95L12 2.5z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.14-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.14a.5.5 0 0 1 .96 0l1.58 6.14a2 2 0 0 0 1.44 1.44l6.14 1.58a.5.5 0 0 1 0 .96l-6.14 1.58a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0z"/><path d="M20 3v4M22 5h-4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-phone-app" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2.5"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8M16 13H8M16 17H8"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M9.6 5C5.9 6.6 3.5 9.7 3.5 13.6V19h6.2v-6H6.6c.2-2.5 1.8-4.4 4.1-5.4L9.6 5Zm10 0c-3.7 1.6-6.1 4.7-6.1 8.6V19h6.2v-6h-3.1c.2-2.5 1.8-4.4 4.1-5.4L19.6 5Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+    <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 6h.01M6 18h.01"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+  </svg>
+
+  <!-- ============ Header ============ -->
+  <header class="header" data-header>
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="Sean Dinwiddie, back to top">
+        <span class="brand__mark" aria-hidden="true">SD</span>
+        <span class="brand__name">Sean Dinwiddie<small>Sean Tech Solutions</small></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#record">Track record</a>
+        <a href="#skills">Skills</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme">
+          <svg class="i i-sun"><use href="#i-sun"/></svg>
+          <svg class="i i-moon"><use href="#i-moon"/></svg>
+        </button>
+        <a class="btn btn--ghost btn--sm hide-sm" href="assets/Sean-Dinwiddie-Resume.pdf" download="Sean-Dinwiddie-Resume.pdf">
+          <svg class="i i-dl"><use href="#i-download"/></svg>Résumé
+        </a>
+        <a class="btn btn--primary btn--sm hide-xs" href="#contact">Hire me</a>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg class="i"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#record">Track record</a>
+      <a href="#skills">Skills</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn--primary" href="assets/Sean-Dinwiddie-Resume.pdf" download="Sean-Dinwiddie-Resume.pdf">
+        <svg class="i i-dl"><use href="#i-download"/></svg>Download résumé
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ Hero ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <div class="eyebrow reveal">
+            <span class="eyebrow__badge"><svg class="i"><use href="#i-shield"/></svg>Preferred Freelancer</span>
+            Full Stack Architect &amp; Technical Consultant
+          </div>
+
+          <h1 id="hero-title" class="reveal" style="--d:.08s">
+            <span class="sr-only">I architect and build web platforms, SaaS products, mobile apps, AI systems and cloud APIs that scale.</span>
+            <span aria-hidden="true">
+              <span class="line">I architect &amp; build</span>
+              <span class="line rotator" data-rotator>
+                <span class="rotator__word is-active">web platforms</span>
+                <span class="rotator__word">SaaS products</span>
+                <span class="rotator__word">mobile apps</span>
+                <span class="rotator__word">AI systems</span>
+                <span class="rotator__word">cloud APIs</span>
+              </span>
+              <span class="line">that scale.</span>
+            </span>
+          </h1>
+
+          <p class="hero__lead reveal" style="--d:.16s">
+            Hi, I’m <strong>Sean Dinwiddie</strong>, an AI full-stack developer working across web, mobile, SaaS, APIs and cloud.
+            For more than two decades I’ve designed scalable, high-performance systems that turn into real business value.
+          </p>
+
+          <div class="hero__cta reveal" style="--d:.24s">
+            <a class="btn btn--primary btn--lg" href="#work">View my work <svg class="i arrow"><use href="#i-arrow-right"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="assets/Sean-Dinwiddie-Resume.pdf" download="Sean-Dinwiddie-Resume.pdf">
+              <svg class="i i-dl"><use href="#i-download"/></svg>Download résumé
+            </a>
+          </div>
+
+          <div class="hero__stats reveal" style="--d:.32s">
+            <div class="stat">
+              <div class="stat__value"><span data-count="20">20</span><span class="unit">+</span></div>
+              <div class="stat__label">Years of experience</div>
+            </div>
+            <div class="stat">
+              <div class="stat__value"><span data-count="5" data-decimals="1">5.0</span><span class="unit">★</span></div>
+              <div class="stat__label">Client rating</div>
+            </div>
+            <div class="stat">
+              <div class="stat__value"><span data-count="99">99</span><span class="unit">%</span></div>
+              <div class="stat__label">On budget</div>
+            </div>
+            <div class="stat">
+              <div class="stat__value"><span data-count="98">98</span><span class="unit">%</span></div>
+              <div class="stat__label">On time</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" style="--d:.2s" data-tilt>
+          <div class="portrait">
+            <div class="portrait__inner">
+              <img src="assets/img/avatar.png" alt="Portrait of Sean Dinwiddie" width="480" height="480" fetchpriority="high">
+              <div class="portrait__caption">
+                <strong>Sean Dinwiddie</strong>
+                <span>Sean Tech Solutions · since 2010</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card float-card--rating">
+            <div>
+              <span class="stars" aria-hidden="true">
+                <svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg>
+              </span>
+              <strong>5.0 rating</strong>
+              <small>60 client reviews</small>
+            </div>
+          </div>
+
+          <div class="float-card float-card--badge">
+            <span class="float-card__icon"><svg class="i"><use href="#i-shield"/></svg></span>
+            <div><strong>Verified</strong><small>by Freelancer</small></div>
+          </div>
+
+          <div class="float-card float-card--code" aria-hidden="true">
+            <div><span class="code-k">const</span> sean = {</div>
+            <div>&nbsp;&nbsp;role: <span class="code-s">"Full-Stack Architect"</span>,</div>
+            <div>&nbsp;&nbsp;experience: <span class="code-v">"20+ yrs"</span>,</div>
+            <div>&nbsp;&nbsp;focus: <span class="code-s">"systems that scale"</span>,</div>
+            <div>};</div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">Scroll</div>
+    </section>
+
+    <!-- ============ Stack marquee ============ -->
+    <div class="marquee" aria-label="Technologies Sean works with">
+      <div class="marquee__track" data-marquee>
+        <span class="marquee__item">React.js</span>
+        <span class="marquee__item">TypeScript</span>
+        <span class="marquee__item">Node.js</span>
+        <span class="marquee__item">Python</span>
+        <span class="marquee__item">Django</span>
+        <span class="marquee__item">Laravel</span>
+        <span class="marquee__item">Flutter</span>
+        <span class="marquee__item">Vue.js</span>
+        <span class="marquee__item">PostgreSQL</span>
+        <span class="marquee__item">Machine Learning</span>
+        <span class="marquee__item">ASP.NET</span>
+        <span class="marquee__item">Rust</span>
+        <span class="marquee__item">RESTful APIs</span>
+        <span class="marquee__item">Shopify</span>
+        <span class="marquee__item">Ethereum</span>
+        <span class="marquee__item">IoT &amp; MQTT</span>
+      </div>
+    </div>
+
+    <!-- ============ About ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about__text">
+          <span class="kicker reveal">01 · About</span>
+          <h2 id="about-title" class="section-title reveal" style="--d:.06s">Two decades of building software that scales.</h2>
+          <p class="about__lead reveal" style="--d:.12s">
+            I’m a full-stack architect, engineer and technical consultant. I design and build <em>scalable, high-performance systems</em>, and I judge them by the business value they deliver.
+          </p>
+          <p class="reveal" style="--d:.16s">
+            My work spans web platforms, SaaS products, mobile apps, APIs and AI. Clients bring me in to own the architecture and still ship the details, from a quick fix on a live website to a full platform build.
+          </p>
+          <p class="reveal" style="--d:.2s">
+            I’ve been on Freelancer since 2010, where I’m a Verified, Preferred Freelancer with a 5.0 rating.
+          </p>
+
+          <ul class="expertise reveal" style="--d:.24s" aria-label="Core expertise">
+            <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Web &amp; software architecture and implementation</li>
+            <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Application development with strict typing</li>
+            <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Full-stack development with modern frameworks</li>
+            <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Performance optimization &amp; scalability</li>
+            <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>User-centric interface design &amp; development</li>
+            <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Technical consulting &amp; business value</li>
+          </ul>
+        </div>
+
+        <aside class="about__side">
+          <figure class="card quote-card reveal" style="--d:.1s">
+            <svg class="i i-quote"><use href="#i-quote"/></svg>
+            <blockquote>Think of me as your technical force multiplier.</blockquote>
+            <figcaption>Sean Dinwiddie</figcaption>
+          </figure>
+
+          <div class="card facts reveal" style="--d:.16s">
+            <dl>
+              <div class="facts__row"><dt><svg class="i"><use href="#i-briefcase"/></svg>Business</dt><dd>Sean Tech Solutions</dd></div>
+              <div class="facts__row"><dt><svg class="i"><use href="#i-pin"/></svg>Based in</dt><dd>United States</dd></div>
+              <div class="facts__row"><dt><svg class="i"><use href="#i-calendar"/></svg>On Freelancer since</dt><dd>April 2010</dd></div>
+              <div class="facts__row"><dt><svg class="i"><use href="#i-dollar"/></svg>Hourly rate</dt><dd>$50 USD / hour</dd></div>
+              <div class="facts__row"><dt><svg class="i"><use href="#i-globe"/></svg>Language</dt><dd>English</dd></div>
+            </dl>
+          </div>
+
+          <div class="card resume-card reveal" style="--d:.22s">
+            <div class="resume-card__info">
+              <span class="resume-card__icon"><svg class="i"><use href="#i-file"/></svg></span>
+              <div><strong>Résumé</strong><small>PDF · Letter size · 2 pages</small></div>
+            </div>
+            <a class="btn btn--primary btn--sm" href="assets/Sean-Dinwiddie-Resume.pdf" download="Sean-Dinwiddie-Resume.pdf">
+              <svg class="i i-dl"><use href="#i-download"/></svg>Download
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ Services ============ -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker reveal">02 · Services</span>
+            <h2 id="services-title" class="section-title reveal" style="--d:.06s">What I can build for you.</h2>
+          </div>
+          <p class="section-sub reveal" style="--d:.12s">From the first architecture sketch to production: one engineer who can own the whole stack, front end to back end.</p>
+        </div>
+
+        <div class="services">
+          <article class="card card--lift service reveal">
+            <div class="service__top"><span class="service__icon"><svg class="i"><use href="#i-layers"/></svg></span><span class="service__num">/01</span></div>
+            <h3>Software Architecture</h3>
+            <p>Architecture design and implementation for products that have to grow: clear boundaries, strictly typed code and systems built for scale from the start.</p>
+            <ul class="tags"><li class="tag">System design</li><li class="tag">TypeScript</li><li class="tag">Scalability</li></ul>
+          </article>
+
+          <article class="card card--lift service reveal" style="--d:.06s">
+            <div class="service__top"><span class="service__icon"><svg class="i"><use href="#i-code"/></svg></span><span class="service__num">/02</span></div>
+            <h3>Full-Stack Web &amp; SaaS</h3>
+            <p>Modern web apps end to end, with React or Vue on the front, Node.js, Django, Laravel or ASP.NET behind, and solid databases underneath.</p>
+            <ul class="tags"><li class="tag">React.js</li><li class="tag">Node.js</li><li class="tag">Django</li><li class="tag">PostgreSQL</li></ul>
+          </article>
+
+          <article class="card card--lift service reveal" style="--d:.12s">
+            <div class="service__top"><span class="service__icon"><svg class="i"><use href="#i-sparkles"/></svg></span><span class="service__num">/03</span></div>
+            <h3>AI &amp; Machine Learning</h3>
+            <p>AI features that work inside real products: computer vision for quality inspection, diagnostic image analysis and AI-driven recommendations.</p>
+            <ul class="tags"><li class="tag">Machine Learning</li><li class="tag">YOLOv8</li><li class="tag">Image Processing</li></ul>
+          </article>
+
+          <article class="card card--lift service reveal">
+            <div class="service__top"><span class="service__icon"><svg class="i"><use href="#i-phone-app"/></svg></span><span class="service__num">/04</span></div>
+            <h3>Mobile Apps</h3>
+            <p>Cross-platform apps in Flutter plus native iOS and Android work, including real-time features such as live order tracking.</p>
+            <ul class="tags"><li class="tag">Flutter</li><li class="tag">iOS</li><li class="tag">Android</li></ul>
+          </article>
+
+          <article class="card card--lift service reveal" style="--d:.06s">
+            <div class="service__top"><span class="service__icon"><svg class="i"><use href="#i-cloud"/></svg></span><span class="service__num">/05</span></div>
+            <h3>APIs, Cloud &amp; Performance</h3>
+            <p>RESTful APIs, OAuth, real-time WebSocket feeds and integrations, tuned for speed, uptime and the traffic you expect next year.</p>
+            <ul class="tags"><li class="tag">RESTful API</li><li class="tag">OAuth</li><li class="tag">WebSocket</li></ul>
+          </article>
+
+          <article class="card card--lift service reveal" style="--d:.12s">
+            <div class="service__top"><span class="service__icon"><svg class="i"><use href="#i-bulb"/></svg></span><span class="service__num">/06</span></div>
+            <h3>UX &amp; Technical Consulting</h3>
+            <p>User-centric interfaces, plus hands-on technical consulting that ties every engineering decision back to business value.</p>
+            <ul class="tags"><li class="tag">UI / UX</li><li class="tag">App Design</li><li class="tag">Consulting</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Work ============ -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker reveal">03 · Selected work</span>
+            <h2 id="work-title" class="section-title reveal" style="--d:.06s">Projects with measurable results.</h2>
+          </div>
+          <div class="filters reveal" style="--d:.12s" role="group" aria-label="Filter projects">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All<span class="filter__count"></span></button>
+            <button class="filter" type="button" data-filter="web" aria-pressed="false">Web<span class="filter__count"></span></button>
+            <button class="filter" type="button" data-filter="mobile" aria-pressed="false">Mobile<span class="filter__count"></span></button>
+            <button class="filter" type="button" data-filter="ai" aria-pressed="false">AI / ML<span class="filter__count"></span></button>
+            <button class="filter" type="button" data-filter="blockchain" aria-pressed="false">Blockchain / Trading<span class="filter__count"></span></button>
+          </div>
+        </div>
+
+        <div class="projects" data-projects>
+          <!-- Project: LMS -->
+          <article class="project reveal" data-cat="web">
+            <div class="project__media">
+              <img src="assets/img/lms.jpg" alt="Learning management system dashboard with courses and progress tracking" loading="lazy" width="1200" height="900">
+              <span class="project__cat">Website</span>
+              <span class="project__open" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+            <div class="project__body">
+              <div class="project__meta"><span><svg class="i"><use href="#i-calendar"/></svg>Jun 2023 – Sep 2023</span></div>
+              <h3>Learning Management System</h3>
+              <p class="project__desc">A complete e-learning platform with video courses, quizzes, progress tracking and certificate management, plus AI-powered learning-path recommendations.</p>
+              <div class="metrics">
+                <div class="metric"><b>50K+</b><span>Students</span></div>
+                <div class="metric"><b>200+</b><span>Courses</span></div>
+                <div class="metric"><b>85%</b><span>Completion rate</span></div>
+              </div>
+            </div>
+            <button class="project__btn" type="button" aria-label="Open project details: Learning Management System"></button>
+            <template class="project__more">
+              <div class="modal__grid">
+                <div>
+                  <h4>What was built</h4>
+                  <ul class="feature-list">
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Video course delivery and quizzes</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Learner progress tracking</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Certification management</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>AI-powered learning-path recommendations</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Impact</h4>
+                  <p class="modal__note" style="margin-top:0">An 85% course completion rate, against an industry average of about 15%.</p>
+                  <h4 style="margin-top:1.5rem">Collaborators</h4>
+                  <p class="modal__note" style="margin-top:0">Educational content creators and a learning experience designer.</p>
+                </div>
+              </div>
+            </template>
+          </article>
+
+          <!-- Project: Trading -->
+          <article class="project reveal" style="--d:.08s" data-cat="blockchain">
+            <div class="project__media">
+              <img src="assets/img/trading.jpg" alt="Crypto trading platform with live candlestick chart, order book and depth chart" loading="lazy" width="1200" height="900">
+              <span class="project__cat">Blockchain / Trading</span>
+              <span class="project__open" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+            <div class="project__body">
+              <div class="project__meta"><span><svg class="i"><use href="#i-calendar"/></svg>Oct 2024 – Jan 2025</span><span><svg class="i"><use href="#i-code"/></svg>WebSocket · D3.js</span></div>
+              <h3>Crypto Trading Bot Platform</h3>
+              <p class="project__desc">A real-time crypto trading platform with live charting, automated trading bots, analytics and multi-exchange integration.</p>
+              <div class="metrics">
+                <div class="metric"><b>$5M+</b><span>Daily volume</span></div>
+                <div class="metric"><b>99.99%</b><span>Uptime</span></div>
+                <div class="metric"><b>&lt;100ms</b><span>Order execution</span></div>
+              </div>
+            </div>
+            <button class="project__btn" type="button" aria-label="Open project details: Crypto Trading Bot Platform"></button>
+            <template class="project__more">
+              <div class="modal__grid">
+                <div>
+                  <h4>What was built</h4>
+                  <ul class="feature-list">
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Real-time charting on live WebSocket feeds</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Automated trading bots</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Trading analytics and D3.js visualizations</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Multi-exchange integration</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Stack</h4>
+                  <ul class="tags"><li class="tag">WebSocket</li><li class="tag">D3.js</li></ul>
+                  <h4 style="margin-top:1.5rem">Collaborators</h4>
+                  <p class="modal__note" style="margin-top:0">A quantitative analyst and a blockchain specialist.</p>
+                </div>
+              </div>
+            </template>
+          </article>
+
+          <!-- Project: AI image recognition -->
+          <article class="project reveal" data-cat="ai">
+            <div class="project__media">
+              <img src="assets/img/vision.jpg" alt="AI image recognition system detecting and classifying objects" loading="lazy" width="1200" height="900">
+              <span class="project__cat">AI / ML</span>
+              <span class="project__open" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+            <div class="project__body">
+              <div class="project__meta"><span><svg class="i"><use href="#i-calendar"/></svg>Aug 2024 – Nov 2024</span><span><svg class="i"><use href="#i-code"/></svg>YOLOv8 · ResNet</span></div>
+              <h3>AI Image Recognition System</h3>
+              <p class="project__desc">A computer-vision platform for image classification, object detection and automated quality inspection, built on YOLOv8 and ResNet models.</p>
+              <div class="metrics">
+                <div class="metric"><b>97.5%</b><span>Detection accuracy</span></div>
+                <div class="metric"><b>80%</b><span>Less manual inspection</span></div>
+                <div class="metric"><b>15+</b><span>Manufacturing clients</span></div>
+              </div>
+            </div>
+            <button class="project__btn" type="button" aria-label="Open project details: AI Image Recognition System"></button>
+            <template class="project__more">
+              <div class="modal__grid">
+                <div>
+                  <h4>What was built</h4>
+                  <ul class="feature-list">
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Image classification</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Object detection</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Automated quality inspection for manufacturing</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Models</h4>
+                  <ul class="tags"><li class="tag">YOLOv8</li><li class="tag">ResNet</li><li class="tag">Computer vision</li></ul>
+                  <h4 style="margin-top:1.5rem">Impact</h4>
+                  <p class="modal__note" style="margin-top:0">Manual inspection time cut by 80% for more than 15 manufacturing clients.</p>
+                </div>
+              </div>
+            </template>
+          </article>
+
+          <!-- Project: Boat sales -->
+          <article class="project reveal" style="--d:.08s" data-cat="web">
+            <div class="project__media">
+              <img src="assets/img/boat.jpg" alt="Boat sales website listing page with photo gallery and specifications" loading="lazy" width="910" height="683">
+              <span class="project__cat">Website</span>
+              <span class="project__open" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+            <div class="project__body">
+              <div class="project__meta"><span><svg class="i"><use href="#i-cart"/></svg>Marketplace</span></div>
+              <h3>Boat Sales Website</h3>
+              <p class="project__desc">A marketplace for boats, yachts and marine products, with rich listings, search and filtering, role-based dashboards, lead management and an admin panel.</p>
+              <div class="metrics">
+                <div class="metric"><b>Listings</b><span>Search &amp; filtering</span></div>
+                <div class="metric"><b>Roles</b><span>Role-based dashboards</span></div>
+                <div class="metric"><b>Leads</b><span>Lead management</span></div>
+              </div>
+            </div>
+            <button class="project__btn" type="button" aria-label="Open project details: Boat Sales Website"></button>
+            <template class="project__more">
+              <div class="modal__grid">
+                <div>
+                  <h4>What was built</h4>
+                  <ul class="feature-list">
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Listings for boats, yachts and marine products</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Search and filtering</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Role-based dashboards</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Lead management and an admin panel</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Type</h4>
+                  <p class="modal__note" style="margin-top:0">Marine marketplace website.</p>
+                </div>
+              </div>
+            </template>
+          </article>
+
+          <!-- Project: AI healthcare -->
+          <article class="project reveal" data-cat="ai">
+            <div class="project__media">
+              <img src="assets/img/healthcare.jpg" alt="AI healthcare diagnostics interface analyzing medical images" loading="lazy" width="1200" height="900">
+              <span class="project__cat">AI / ML</span>
+              <span class="project__open" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+            <div class="project__body">
+              <div class="project__meta"><span><svg class="i"><use href="#i-calendar"/></svg>Mar 2019 – Aug 2019</span></div>
+              <h3>AI Healthcare Diagnostics</h3>
+              <p class="project__desc">A medical diagnostics platform that combines medical image analysis with clinical decision support.</p>
+              <div class="metrics">
+                <div class="metric"><b>95%</b><span>Diagnostic accuracy</span></div>
+                <div class="metric"><b>30+</b><span>Clinics</span></div>
+                <div class="metric"><b>60%</b><span>Faster turnaround</span></div>
+              </div>
+            </div>
+            <button class="project__btn" type="button" aria-label="Open project details: AI Healthcare Diagnostics"></button>
+            <template class="project__more">
+              <div class="modal__grid">
+                <div>
+                  <h4>What was built</h4>
+                  <ul class="feature-list">
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Medical image analysis</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Clinical decision support</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Impact</h4>
+                  <p class="modal__note" style="margin-top:0">95% diagnostic accuracy, used by more than 30 clinics, with a 60% shorter turnaround.</p>
+                </div>
+              </div>
+            </template>
+          </article>
+
+          <!-- Project: Food delivery -->
+          <article class="project reveal" style="--d:.08s" data-cat="mobile">
+            <div class="project__media">
+              <img src="assets/img/food.jpg" alt="Food delivery mobile app screens with live order tracking" loading="lazy" width="1200" height="900">
+              <span class="project__cat">Mobile App</span>
+              <span class="project__open" aria-hidden="true"><svg class="i"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+            <div class="project__body">
+              <div class="project__meta"><span><svg class="i"><use href="#i-calendar"/></svg>Jun 2023 – Oct 2023</span><span><svg class="i"><use href="#i-code"/></svg>Flutter</span></div>
+              <h3>Food Delivery Mobile App</h3>
+              <p class="project__desc">A Flutter delivery app with real-time order tracking, a restaurant portal and an order-routing algorithm.</p>
+              <div class="metrics">
+                <div class="metric"><b>25K+</b><span>Orders in Q1</span></div>
+                <div class="metric"><b>28 min</b><span>Avg. delivery</span></div>
+                <div class="metric"><b>4.8★</b><span>User rating</span></div>
+              </div>
+            </div>
+            <button class="project__btn" type="button" aria-label="Open project details: Food Delivery Mobile App"></button>
+            <template class="project__more">
+              <div class="modal__grid">
+                <div>
+                  <h4>What was built</h4>
+                  <ul class="feature-list">
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Real-time order tracking</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Restaurant portal</li>
+                    <li><span class="check"><svg class="i"><use href="#i-check"/></svg></span>Order-routing algorithm</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Stack</h4>
+                  <ul class="tags"><li class="tag">Flutter</li></ul>
+                  <h4 style="margin-top:1.5rem">Impact</h4>
+                  <p class="modal__note" style="margin-top:0">More than 25,000 orders in the first quarter, a 28-minute average delivery time and a 4.8-star user rating.</p>
+                </div>
+              </div>
+            </template>
+          </article>
+        </div>
+
+        <div class="work-more reveal">
+          <a class="btn btn--ghost" href="https://www.freelancer.com/u/seandinwiddie" target="_blank" rel="noopener">
+            See the full portfolio on Freelancer <svg class="i arrow"><use href="#i-arrow-up-right"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Track record ============ -->
+    <section class="section" id="record" aria-labelledby="record-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker reveal">04 · Track record</span>
+            <h2 id="record-title" class="section-title reveal" style="--d:.06s">A track record clients can check.</h2>
+          </div>
+          <p class="section-sub reveal" style="--d:.12s">On Freelancer since 2010, with ratings and delivery stats anyone can verify on my public profile.</p>
+        </div>
+
+        <div class="record">
+          <div class="card score reveal">
+            <div class="score__big">
+              <span class="score__num"><span data-count="5" data-decimals="1">5.0</span></span>
+              <span class="score__stars">
+                <span class="stars" aria-label="5 out of 5 stars">
+                  <svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg>
+                </span>
+                <small>Average across 60 reviews</small>
+              </span>
+            </div>
+            <div class="badges">
+              <div class="badge-row"><svg class="i"><use href="#i-award"/></svg>Preferred Freelancer</div>
+              <div class="badge-row"><svg class="i"><use href="#i-shield"/></svg>Verified by Freelancer</div>
+              <div class="badge-row"><svg class="i"><use href="#i-users"/></svg>6 recommendations</div>
+              <div class="badge-row"><svg class="i"><use href="#i-calendar"/></svg>Member since<small>April 24, 2010</small></div>
+            </div>
+          </div>
+
+          <div class="card rings-card reveal" style="--d:.08s">
+            <div class="rings">
+              <div class="ring" data-ring="94">
+                <div class="ring__dial">
+                  <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring__track" cx="60" cy="60" r="52"/><circle class="ring__bar" cx="60" cy="60" r="52"/></svg>
+                  <span class="ring__value"><span><span data-count="94">94</span>%</span></span>
+                </div>
+                <span class="ring__label">Jobs completed</span>
+              </div>
+              <div class="ring" data-ring="99">
+                <div class="ring__dial">
+                  <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring__track" cx="60" cy="60" r="52"/><circle class="ring__bar" cx="60" cy="60" r="52"/></svg>
+                  <span class="ring__value"><span><span data-count="99">99</span>%</span></span>
+                </div>
+                <span class="ring__label">On budget</span>
+              </div>
+              <div class="ring" data-ring="98">
+                <div class="ring__dial">
+                  <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring__track" cx="60" cy="60" r="52"/><circle class="ring__bar" cx="60" cy="60" r="52"/></svg>
+                  <span class="ring__value"><span><span data-count="98">98</span>%</span></span>
+                </div>
+                <span class="ring__label">On time</span>
+              </div>
+              <div class="ring" data-ring="90">
+                <div class="ring__dial">
+                  <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring__track" cx="60" cy="60" r="52"/><circle class="ring__bar" cx="60" cy="60" r="52"/></svg>
+                  <span class="ring__value"><span><span data-count="90">90</span>%</span></span>
+                </div>
+                <span class="ring__label">Accept rate</span>
+              </div>
+            </div>
+            <p class="record__note">
+              <svg class="i"><use href="#i-shield"/></svg>
+              <span>Figures from my <a href="https://www.freelancer.com/u/seandinwiddie" target="_blank" rel="noopener">Freelancer.com profile</a>, December 2026.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Skills ============ -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker reveal">05 · Skills</span>
+            <h2 id="skills-title" class="section-title reveal" style="--d:.06s">Hands-on across the whole stack.</h2>
+          </div>
+          <p class="section-sub reveal" style="--d:.12s">From strictly typed front ends to firmware, I choose the tool that fits the problem.</p>
+        </div>
+
+        <div class="skills">
+          <div class="card skill-group reveal">
+            <h3><svg class="i"><use href="#i-terminal"/></svg>Languages</h3>
+            <ul class="chips"><li class="chip">TypeScript</li><li class="chip">JavaScript</li><li class="chip">Python</li><li class="chip">PHP</li><li class="chip">Java</li><li class="chip">C#</li><li class="chip">C++</li><li class="chip">C</li><li class="chip">Rust</li><li class="chip">SQL</li></ul>
+          </div>
+          <div class="card skill-group reveal" style="--d:.06s">
+            <h3><svg class="i"><use href="#i-monitor"/></svg>Frontend &amp; UI</h3>
+            <ul class="chips"><li class="chip">React.js</li><li class="chip">Vue.js</li><li class="chip">AngularJS</li><li class="chip">HTML5</li><li class="chip">CSS</li><li class="chip">UI / User Interface</li><li class="chip">UX / User Experience</li><li class="chip">App Design</li></ul>
+          </div>
+          <div class="card skill-group reveal" style="--d:.12s">
+            <h3><svg class="i"><use href="#i-server"/></svg>Backend, APIs &amp; DevOps</h3>
+            <ul class="chips"><li class="chip">Node.js</li><li class="chip">Django</li><li class="chip">Laravel</li><li class="chip">ASP.NET</li><li class="chip">RESTful API</li><li class="chip">OAuth</li><li class="chip">Linux</li><li class="chip">Git</li><li class="chip">Agile Development</li></ul>
+          </div>
+          <div class="card skill-group reveal">
+            <h3><svg class="i"><use href="#i-db"/></svg>Databases</h3>
+            <ul class="chips"><li class="chip">PostgreSQL</li><li class="chip">MySQL</li><li class="chip">Microsoft SQL Server</li><li class="chip">SQLite</li><li class="chip">MongoDB &amp; CouchDB</li><li class="chip">Database Administration</li></ul>
+          </div>
+          <div class="card skill-group reveal" style="--d:.06s">
+            <h3><svg class="i"><use href="#i-phone-app"/></svg>Mobile</h3>
+            <ul class="chips"><li class="chip">Flutter</li><li class="chip">Android</li><li class="chip">iOS Development</li><li class="chip">Mobile App Development</li></ul>
+          </div>
+          <div class="card skill-group reveal" style="--d:.12s">
+            <h3><svg class="i"><use href="#i-sparkles"/></svg>AI &amp; Data</h3>
+            <ul class="chips"><li class="chip">Artificial Intelligence</li><li class="chip">Machine Learning</li><li class="chip">Data Science</li><li class="chip">Image Processing</li><li class="chip">Data Analytics</li><li class="chip">Web Scraping</li></ul>
+          </div>
+          <div class="card skill-group reveal">
+            <h3><svg class="i"><use href="#i-cart"/></svg>Commerce &amp; Platforms</h3>
+            <ul class="chips"><li class="chip">Shopify</li><li class="chip">WooCommerce</li><li class="chip">WordPress</li><li class="chip">eCommerce</li><li class="chip">LMS</li><li class="chip">Odoo</li><li class="chip">ERP</li><li class="chip">CRM</li></ul>
+          </div>
+          <div class="card skill-group reveal" style="--d:.06s">
+            <h3><svg class="i"><use href="#i-chip"/></svg>Embedded &amp; IoT</h3>
+            <ul class="chips"><li class="chip">Embedded Systems</li><li class="chip">Firmware</li><li class="chip">Internet of Things</li><li class="chip">Arduino</li><li class="chip">MQTT</li><li class="chip">Bluetooth Low Energy</li><li class="chip">Microcontrollers</li><li class="chip">PCB Layout</li></ul>
+          </div>
+          <div class="card skill-group reveal" style="--d:.12s">
+            <h3><svg class="i"><use href="#i-lock"/></svg>Blockchain &amp; Security</h3>
+            <ul class="chips"><li class="chip">Blockchain</li><li class="chip">Ethereum</li><li class="chip">Cryptography</li><li class="chip">Web Security</li><li class="chip">Penetration Testing</li></ul>
+          </div>
+          <div class="card skill-group reveal">
+            <h3><svg class="i"><use href="#i-cube"/></svg>Design &amp; 3D</h3>
+            <ul class="chips"><li class="chip">3D Modelling</li><li class="chip">3D Rendering</li><li class="chip">3D Animation</li><li class="chip">Graphic Design</li><li class="chip">Adobe Illustrator</li><li class="chip">Photoshop</li></ul>
+          </div>
+          <div class="card skill-cta reveal" style="--d:.06s">
+            <div>
+              <strong>Plus 200+ more skills on Freelancer.</strong>
+              <p>From CAD and technical writing to PCB design and video production.</p>
+            </div>
+            <a class="btn btn--ghost" href="https://www.freelancer.com/u/seandinwiddie" target="_blank" rel="noopener">Full profile <svg class="i arrow"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Reviews ============ -->
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker reveal">06 · Reviews</span>
+            <h2 id="reviews-title" class="section-title reveal" style="--d:.06s">What clients say.</h2>
+          </div>
+          <p class="section-sub reveal" style="--d:.12s">Recent five-star reviews from verified clients on Freelancer.com.</p>
+        </div>
+
+        <div class="recent reveal">
+          <div class="recent__label"><span class="dot"></span>Recently delivered · Oct – Dec 2026</div>
+          <div class="marquee marquee--small marquee--reverse">
+            <div class="marquee__track" data-marquee>
+              <span class="marquee__item">Convert ASP.NET DB to Desktop</span>
+              <span class="marquee__item">Fix Data Display Issue on Sub-Domains</span>
+              <span class="marquee__item">Victron PV Automation with Node-RED</span>
+              <span class="marquee__item">BizFete Wholesale Site Fixes &amp; Redesign</span>
+              <span class="marquee__item">Dashboard Cosmetic Redesign</span>
+              <span class="marquee__item">React UI/UX Pages Redesign</span>
+              <span class="marquee__item">Add Catering Pages to Restaurant Site</span>
+              <span class="marquee__item">Realistic 3D Automotive Seat Configurator Models</span>
+              <span class="marquee__item">Roblox RP Game Creation</span>
+              <span class="marquee__item">Modern Indoor Lighting Design</span>
+              <span class="marquee__item">Translate Austrian Prints &amp; 3D Models</span>
+              <span class="marquee__item">Residential Subdivision Sketch Plan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews">
+          <figure class="card review reveal">
+            <div class="review__head"><span class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span><svg class="i i-quote"><use href="#i-quote"/></svg></div>
+            <blockquote>Sean figured out my web site quickly and his fix was quite fast. I was very impressed with his work.</blockquote>
+            <figcaption><span class="review__avatar"><svg class="i"><use href="#i-shield"/></svg></span><span><span class="review__who">Verified client</span><br><span class="review__proj">Fix Data Display Issue on Sub-Domains · Dec 2026</span></span></figcaption>
+          </figure>
+
+          <figure class="card review reveal" style="--d:.06s">
+            <div class="review__head"><span class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span><svg class="i i-quote"><use href="#i-quote"/></svg></div>
+            <blockquote>Sean has been fantastic to work with. He is professional, responsive, and truly cares about the quality of his work. …</blockquote>
+            <figcaption><span class="review__avatar"><svg class="i"><use href="#i-shield"/></svg></span><span><span class="review__who">Verified client</span><br><span class="review__proj">Dashboard Cosmetic Redesign · Nov 2026</span></span></figcaption>
+          </figure>
+
+          <figure class="card review reveal" style="--d:.12s">
+            <div class="review__head"><span class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span><svg class="i i-quote"><use href="#i-quote"/></svg></div>
+            <blockquote>He was really professional, delivered on time, was proactive. I would continue working with him in the future.</blockquote>
+            <figcaption><span class="review__avatar"><svg class="i"><use href="#i-shield"/></svg></span><span><span class="review__who">Verified client</span><br><span class="review__proj">React UI/UX Pages Redesign · Oct 2026</span></span></figcaption>
+          </figure>
+
+          <figure class="card review reveal">
+            <div class="review__head"><span class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span><svg class="i i-quote"><use href="#i-quote"/></svg></div>
+            <blockquote>I hired him to move an old ASP.NET dbase from an online server to my pc. Works perfectly and he did it very quickly. …</blockquote>
+            <figcaption><span class="review__avatar"><svg class="i"><use href="#i-shield"/></svg></span><span><span class="review__who">Verified client</span><br><span class="review__proj">Convert ASP.NET DB to Desktop · Dec 2026</span></span></figcaption>
+          </figure>
+
+          <figure class="card review reveal" style="--d:.06s">
+            <div class="review__head"><span class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span><svg class="i i-quote"><use href="#i-quote"/></svg></div>
+            <blockquote>Sean was very professional and did an excellent job. He was great to work with, and I would highly recommend him.</blockquote>
+            <figcaption><span class="review__avatar">M</span><span><span class="review__who">Mike · United States</span><br><span class="review__proj">Translate Austrian Prints &amp; 3D Models · Nov 2026</span></span></figcaption>
+          </figure>
+
+          <figure class="card review reveal" style="--d:.12s">
+            <div class="review__head"><span class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span><svg class="i i-quote"><use href="#i-quote"/></svg></div>
+            <blockquote>The project ran smoothly because the collaboration from the early stage has been awesome.</blockquote>
+            <figcaption><span class="review__avatar"><svg class="i"><use href="#i-shield"/></svg></span><span><span class="review__who">Verified client</span><br><span class="review__proj">Victron PV Automation with Node-RED · Nov 2026</span></span></figcaption>
+          </figure>
+
+          <figure class="card review reveal">
+            <div class="review__head"><span class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span><svg class="i i-quote"><use href="#i-quote"/></svg></div>
+            <blockquote>Sean is smart, professional and very capable. He listens, asks the right questions …</blockquote>
+            <figcaption><span class="review__avatar"><svg class="i"><use href="#i-shield"/></svg></span><span><span class="review__who">Verified client</span><br><span class="review__proj">Modern Indoor Lighting Design · Nov 2026</span></span></figcaption>
+          </figure>
+
+          <figure class="card review reveal" style="--d:.06s">
+            <div class="review__head"><span class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span><svg class="i i-quote"><use href="#i-quote"/></svg></div>
+            <blockquote>Great designer. Fast, accurate and professional.</blockquote>
+            <figcaption><span class="review__avatar">P</span><span><span class="review__who">PiWild · Croatia</span><br><span class="review__proj">Triestine Deck: Style Test Card · Nov 2026</span></span></figcaption>
+          </figure>
+
+          <figure class="card review reveal" style="--d:.12s">
+            <div class="review__head"><span class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></span><svg class="i i-quote"><use href="#i-quote"/></svg></div>
+            <blockquote>Sean did a great job adding our Catering and Banquet inquiry pages to our restaurant website. …</blockquote>
+            <figcaption><span class="review__avatar"><svg class="i"><use href="#i-shield"/></svg></span><span><span class="review__who">Verified client</span><br><span class="review__proj">Add Catering Pages to Restaurant Site · Oct 2026</span></span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-title" style="padding-bottom:0">
+      <div class="container">
+        <div class="cta reveal">
+          <div class="cta__bg" aria-hidden="true"><img src="assets/img/cover.jpg" alt="" loading="lazy" width="1920" height="300"></div>
+          <span class="kicker">07 · Contact</span>
+          <h2 id="contact-title">Let’s build something <span>that scales.</span></h2>
+          <p class="cta__text">Have a product to launch, a platform to modernize or a system that needs to handle more? Get in touch and let’s talk it through.</p>
+          <div class="cta__actions">
+            <a class="btn btn--light btn--lg" href="https://www.freelancer.com/u/seandinwiddie" target="_blank" rel="noopener">
+              Hire me on Freelancer <svg class="i arrow"><use href="#i-arrow-up-right"/></svg>
+            </a>
+            <a class="btn btn--outline-light btn--lg" href="assets/Sean-Dinwiddie-Resume.pdf" download="Sean-Dinwiddie-Resume.pdf">
+              <svg class="i i-dl"><use href="#i-download"/></svg>Download résumé
+            </a>
+          </div>
+
+          <div class="contact-grid">
+            <a class="contact-card" href="mailto:bluewonder0929@gmail.com">
+              <span class="contact-card__icon"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span>
+              <span><small>Email</small><strong>bluewonder0929@gmail.com</strong></span>
+            </a>
+            <a class="contact-card" href="tel:+13527495509">
+              <span class="contact-card__icon"><svg class="i" aria-hidden="true"><use href="#i-phone-app"/></svg></span>
+              <span><small>Phone</small><strong>+1 (352) 749-5509</strong></span>
+            </a>
+            <a class="contact-card" href="https://wa.me/15404436640">
+              <span class="contact-card__icon"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span>
+              <span><small>WhatsApp</small><strong>+15404436640</strong></span>
+              <svg class="i arrow-ur" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+            <a class="contact-card" href="https://www.freelancer.com/u/seandinwiddie" target="_blank" rel="noopener">
+              <span class="contact-card__icon"><svg class="i"><use href="#i-chat"/></svg></span>
+              <span><small>Message or hire</small><strong>@seandinwiddie</strong></span>
+              <svg class="i arrow-ur"><use href="#i-arrow-up-right"/></svg>
+            </a>
+            <a class="contact-card" href="resume.html">
+              <span class="contact-card__icon"><svg class="i"><use href="#i-file"/></svg></span>
+              <span><small>Résumé</small><strong>View online</strong></span>
+              <svg class="i arrow-ur"><use href="#i-arrow-up-right"/></svg>
+            </a>
+            <div class="contact-card">
+              <span class="contact-card__icon"><svg class="i"><use href="#i-pin"/></svg></span>
+              <span><small>Based in</small><strong>United States · Remote</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span data-year>2026</span> Sean Dinwiddie · Sean Tech Solutions</p>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="https://www.freelancer.com/u/seandinwiddie" target="_blank" rel="noopener">Freelancer</a>
+        <a href="resume.html">Résumé</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" data-to-top aria-label="Back to top"><svg class="i"><use href="#i-arrow-up"/></svg></button>
+
+  <!-- Project details dialog -->
+  <dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+    <button class="modal__close" type="button" data-modal-close aria-label="Close project details"><svg class="i"><use href="#i-x"/></svg></button>
+    <div class="modal__media"><img src="" alt="" data-modal-img></div>
+    <div class="modal__body">
+      <div class="project__meta" data-modal-meta></div>
+      <h3 id="modal-title" data-modal-title></h3>
+      <p class="project__desc" data-modal-desc></p>
+      <div class="metrics" data-modal-metrics></div>
+      <div data-modal-more></div>
+      <div class="modal__cta">
+        <a class="btn btn--primary" href="https://www.freelancer.com/u/seandinwiddie" target="_blank" rel="noopener">Start a similar project <svg class="i arrow"><use href="#i-arrow-up-right"/></svg></a>
+        <button class="btn btn--ghost" type="button" data-modal-close>Close</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
